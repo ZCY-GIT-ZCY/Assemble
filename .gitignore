@@ -1,0 +1,7 @@
+*.glb
+*.png
+*.jpg
+*__pycache__*
+*.ply
+*.npz
+*.gif
